@@ -2,9 +2,9 @@
 
 Here is my text
 
-| col1 | col2| col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
+<img width="480" height="360" alt="bird" src="https://github.com/user-attachments/assets/47a187c5-a177-49eb-b2b4-c1b17fe97cd3" />
+
+
 
 | **Information type** | **Description** |
  --- | ---
