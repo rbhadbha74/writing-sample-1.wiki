@@ -30,7 +30,7 @@ Welcome to the writing-sample-1 wiki!
 
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=wa8JoVllvC4">
-         <img src="https://img.youtube.com/vi/wa8JoVllvC4/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
